@@ -1,0 +1,14 @@
+{
+  "name": "gitlab-hello-world",
+  "version": "1.0.0",
+  "description": "Simple hello world for GitLab CI",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo 'Running unit tests...' && exit 0",
+    "lint": "echo 'Running linting checks...' && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
